@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Group Video Call - unDraw style -->
+  <rect width="400" height="300" fill="#f8fafc"/>
+  
+  <!-- Main person (center) -->
+  <circle cx="200" cy="140" r="35" fill="#fca5a5"/>
+  <rect x="165" y="180" width="70" height="60" rx="12" fill="#6366f1"/>
+  
+  <!-- Person 1 (left) -->
+  <circle cx="80" cy="120" r="25" fill="#fcd34d"/>
+  <rect x="60" y="150" width="40" height="45" rx="8" fill="#10b981"/>
+  
+  <!-- Person 2 (right) -->
+  <circle cx="320" cy="120" r="25" fill="#c4b5fd"/>
+  <rect x="300" y="150" width="40" height="45" rx="8" fill="#f59e0b"/>
+  
+  <!-- Connection lines -->
+  <path d="M110 140 Q150 120 165 160" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M290 140 Q250 120 235 160" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="4 4"/>
+  
+  <!-- Video player in background -->
+  <rect x="130" y="40" width="140" height="90" rx="6" fill="#1e293b" opacity="0.1"/>
+  <rect x="135" y="45" width="130" height="80" rx="4" fill="#1e293b"/>
+  
+  <!-- Play icon on video -->
+  <circle cx="200" cy="85" r="15" fill="#6366f1"/>
+  <path d="M194 78 L194 92 L206 85 Z" fill="white"/>
+  
+  <!-- Sync indicator -->
+  <circle cx="200" cy="240" r="20" fill="#10b981"/>
+  <path d="M190 240 L197 247 L212 232" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Chat bubbles -->
+  <rect x="40" y="210" width="45" height="25" rx="6" fill="#f1f5f9"/>
+  <rect x="55" y="218" width="20" height="4" rx="2" fill="#cbd5e1"/>
+  
+  <rect x="315" y="210" width="45" height="25" rx="6" fill="#f1f5f9"/>
+  <circle cx="330" cy="222" r="3" fill="#cbd5e1"/>
+  <circle cx="340" cy="222" r="3" fill="#cbd5e1"/>
+  <circle cx="350" cy="222" r="3" fill="#cbd5e1"/>
+</svg>

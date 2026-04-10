@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Video Streaming Illustration - unDraw style -->
+  <rect width="400" height="300" fill="#f8fafc"/>
+  
+  <!-- Main video player window -->
+  <rect x="80" y="50" width="240" height="160" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Video content area -->
+  <rect x="90" y="60" width="220" height="120" rx="4" fill="#6366f1" opacity="0.1"/>
+  <rect x="90" y="60" width="220" height="120" rx="4" fill="url(#videoGrad)"/>
+  
+  <!-- Play button -->
+  <circle cx="200" cy="120" r="25" fill="#6366f1"/>
+  <path d="M192 110 L192 130 L210 120 Z" fill="white"/>
+  
+  <!-- Progress bar -->
+  <rect x="90" y="190" width="220" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="90" y="190" width="140" height="6" rx="3" fill="#6366f1"/>
+  
+  <!-- Control buttons -->
+  <circle cx="110" cy="205" r="8" fill="#cbd5e1"/>
+  <circle cx="135" cy="205" r="8" fill="#cbd5e1"/>
+  <circle cx="160" cy="205" r="8" fill="#cbd5e1"/>
+  
+  <!-- Person watching -->
+  <circle cx="340" cy="100" r="25" fill="#fca5a5"/>
+  <rect x="325" y="130" width="30" height="50" rx="8" fill="#6366f1"/>
+  
+  <!-- Speech bubble -->
+  <rect x="280" y="70" width="50" height="30" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <circle cx="290" cy="82" r="3" fill="#94a3b8"/>
+  <circle cx="300" cy="82" r="3" fill="#94a3b8"/>
+  <circle cx="310" cy="82" r="3" fill="#94a3b8"/>
+  
+  <!-- Sound waves -->
+  <path d="M360 100 Q370 90 370 100 Q370 110 360 100" stroke="#6366f1" stroke-width="2" fill="none"/>
+  <path d="M365 95 Q380 85 380 100 Q380 115 365 105" stroke="#6366f1" stroke-width="2" fill="none" opacity="0.6"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="videoGrad" x1="90" y1="60" x2="310" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+</svg>

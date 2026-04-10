@@ -1,0 +1,9 @@
+.git
+.next
+out
+dist
+node_modules
+*.msi
+*.exe
+*.blob
+*.sst
