@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   description:
     "Download Watch Player for Windows. Watch videos or listen to music together with friends with synchronized playback and voice chat.",
-  metadataBase: new URL("https://watchtogethar.com"),
+  metadataBase: new URL("https://watcht0get0her.com"),
   openGraph: {
     title: "Watch Player — Watch Together, Talk Together",
     description:
